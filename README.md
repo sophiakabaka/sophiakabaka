@@ -16,8 +16,6 @@
 
 ⚡ Building a data pipeline examining livestock disease trends across Africa — combining data storytelling with a topic close to my heart.
 
-I cut the guidance-seeking line and merged the two overlapping skill lists into one each. Same content, no repetition, slightly punchier. Want any line adjusted further? 😊
-
 
 
 # 💻 Tech Stack:
