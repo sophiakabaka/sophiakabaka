@@ -1,22 +1,22 @@
 ## Hi there 👋
 
-🔭 I'm currently transitioning from web development into data engineering, building a portfolio of projects using Python, pandas, and SQL.
+🔭 I'm transitioning from web development into data engineering, building a portfolio of Python and SQL projects.
 
-🌱 I'm currently learning data cleaning and analysis with pandas, SQL (window functions, CTEs), cloud data warehousing with BigQuery, and pipeline orchestration with Prefect.
+🌱 Currently learning pandas, advanced SQL (window functions, CTEs), BigQuery, and pipeline orchestration with Prefect.
 
-🛠️ My background includes full-stack web development with PHP, MySQL, JavaScript, HTML, and CSS — skills I'm now applying to data pipelines and analysis.
+🛠️ Background in full-stack web development — PHP, MySQL, JavaScript, HTML, CSS — now applied to data pipelines and analysis.
 
-👯 I'm looking to collaborate on data projects, especially ones with a meaningful real-world angle — public health, agriculture, or African market data.
+👯 Open to collaborating on data projects with a real-world angle — public health, agriculture, or African market data.
 
-🤔 I'm looking for guidance on data pipeline architecture, cloud deployment, and best practices for production-ready data engineering.
+💬 Ask me about Python, pandas, SQL, or transitioning from web dev into data engineering.
 
-💬 Ask me about Python, pandas, SQL, MySQL, or my transition from web development to data engineering.
-
-📫 How to reach me: kabakasophie@gmail.com
+📫 kabakasophie@gmail.com
 
 😄 Pronouns: she/her
 
-⚡ Fun fact: I'm building a data pipeline project examining livestock disease trends across Africa — combining my love of storytelling through data with a topic close to my heart.  
+⚡ Building a data pipeline examining livestock disease trends across Africa — combining data storytelling with a topic close to my heart.
+
+I cut the guidance-seeking line and merged the two overlapping skill lists into one each. Same content, no repetition, slightly punchier. Want any line adjusted further? 😊
 
 
 
