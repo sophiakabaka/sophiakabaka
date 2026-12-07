@@ -1,21 +1,18 @@
-## Hi there 👋
+# Hello, I'm Sophie 👋
 
-🔭 I'm transitioning from web development into data engineering, building a portfolio of Python and SQL projects.
+I'm a developer with a background in French and IT, interested in the intersection of language and technology, particularly Natural Language Processing (NLP).
 
-🌱 Currently learning pandas, advanced SQL (window functions, CTEs), BigQuery, and pipeline orchestration with Prefect.
+My technical experience includes full-stack web development, and I'm exploring how programming and computational approaches can be used to work with human language.
 
-🛠️ Background in full-stack web development — PHP, MySQL, JavaScript, HTML, CSS — now applied to data pipelines and analysis.
+### Areas of interest
+- 🗣️ Natural Language Processing and computational linguistics
+- 🌍 Language technology and multilingual applications
+- 🐍 Python programming
+- 💻 Web development and practical software projects
 
-👯 Open to collaborating on data projects with a real-world angle — public health, agriculture, or African market data.
-
-💬 Ask me about Python, pandas, SQL, or transitioning from web dev into data engineering.
-
-📫 kabakasophie@gmail.com
-
-😄 Pronouns: she/her
-
-⚡ Building a data pipeline examining livestock disease trends across Africa — combining data storytelling with a topic close to my heart.
-
+### Technical background
+**Languages:** Python, JavaScript, PHP, HTML, CSS  
+**Databases:** MySQL
 
 
 # 💻 Tech Stack:
