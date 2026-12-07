@@ -1,4 +1,4 @@
-# Hello, I'm Sophie 👋
+# Hello, I'm Sophia 👋
 
 I'm a developer with a background in French and IT, interested in the intersection of language and technology, particularly Natural Language Processing (NLP).
 
@@ -10,9 +10,6 @@ My technical experience includes full-stack web development, and I'm exploring h
 - 🐍 Python programming
 - 💻 Web development and practical software projects
 
-### Technical background
-**Languages:** Python, JavaScript, PHP, HTML, CSS  
-**Databases:** MySQL
 
 
 # 💻 Tech Stack:
